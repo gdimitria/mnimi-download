@@ -4,7 +4,7 @@
 
 ## Λήψη
 
-Τρέχουσα έκδοση: **202** — [Λήψη Mnimi_v202.apk](https://mnimi.dimitriadis.consulting/download/) (περίπου 43 MB)
+Τρέχουσα έκδοση: **203** — [Λήψη Mnimi_v203.apk](https://mnimi.dimitriadis.consulting/download/) (περίπου 43 MB)
 
 ## Εγκατάσταση
 
